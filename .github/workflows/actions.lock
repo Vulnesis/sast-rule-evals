@@ -19,7 +19,7 @@ workflows:
         - 'astral-sh/setup-uv@v10.4.2'
         - 'google/osv-scanner-action@v2.7.1'
         - 'pmd/pmd-github-action@v2.0.0'
-        - 'ruby/setup-ruby@v1.348.0'
+        - 'ruby/setup-ruby@v1.349.0'
         - 'shivammathur/setup-php@2.40.0'
     '.github/workflows/vulnesis.yml':
         - 'actions/checkout@v7.0.1'
@@ -138,9 +138,9 @@ dependencies:
         commit: 'sha1-d9c1f3c5940cbf5923f1354e83fa858b4496ebaa'
         owner_id: 1958157
         repo_id: 432141772
-    'ruby/setup-ruby@v1.348.0':
-        ref: 'v1.348.0'
-        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
+    'ruby/setup-ruby@v1.349.0':
+        ref: 'v1.349.0'
+        commit: 'sha1-d04e0ade5751d863a3a446549819cebffb0a6973'
         owner_id: 210414
         repo_id: 231208785
     'shivammathur/setup-php@2.40.0':

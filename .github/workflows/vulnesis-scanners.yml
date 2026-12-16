@@ -93,7 +93,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Ruby
         continue-on-error: true
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
       - name: Run Brakeman
@@ -433,7 +433,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Ruby
         continue-on-error: true
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
       - name: Generate Ruby CycloneDX SBOM
@@ -1504,7 +1504,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Ruby
         continue-on-error: true
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
       - name: Run RuboCop
