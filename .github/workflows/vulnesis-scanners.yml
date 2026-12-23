@@ -93,7 +93,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Ruby
         continue-on-error: true
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
       - name: Run Brakeman
@@ -399,7 +399,7 @@ jobs:
         if: steps.php-setup.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 5
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           php-version: 8.2
           tools: composer
@@ -433,7 +433,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Ruby
         continue-on-error: true
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
       - name: Generate Ruby CycloneDX SBOM
@@ -1281,7 +1281,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Run OSV-Scanner
         continue-on-error: true
-        uses: google/osv-scanner-action/osv-scanner-action@v2.7.1
+        uses: google/osv-scanner-action/osv-scanner-action@v2.8.0
         with:
           scan-args: |-
             --format=sarif
@@ -1396,7 +1396,7 @@ jobs:
         if: steps.php-setup.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 5
-        uses: shivammathur/setup-php@2.40.0
+        uses: shivammathur/setup-php@2.41.0
         with:
           coverage: none
           php-version: 8.3
@@ -1504,7 +1504,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Set up Ruby
         continue-on-error: true
-        uses: ruby/setup-ruby@v1.348.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
       - name: Run RuboCop
